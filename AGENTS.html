@@ -42,7 +42,7 @@
 
 <div id="agentsmd--educabr2" class="section level1">
 
-<!-- BEGIN governanca-comum v2026-12-25 (fonte: hub, tools/governanca-comum; não editar aqui) -->
+<!-- BEGIN governanca-comum v2026-12-26 (fonte: hub, tools/governanca-comum; não editar aqui) -->
 <div class="section level2">
 <h2 id="governança-comum-do-ecossistema">Governança comum do ecossistema<a class="anchor" aria-label="anchor" href="#governan%C3%A7a-comum-do-ecossistema"></a></h2>
 <blockquote>
@@ -83,6 +83,14 @@
 <strong>Textos lidos, notas e fichamentos</strong>: a base única é <code>mancano-tales/annotated-bibliography</code> (apelido <strong>AB</strong>, pasta irmã <code>annotated-bibliography/</code>; na nuvem, o GitHub). Procure a obra pela chave BibTeX no <code>index.tsv</code> de lá: ele leva ao item do Zotero, ao PDF oficial no Drive (<code>pdf</code> e <code>drive_id</code>), ao texto integral em Markdown (<code>fulltext/&lt;citekey&gt;.md</code>), às notas (<code>notes/&lt;citekey&gt;.md</code>) e aos fichamentos (<code>extended-systematic-analysis-notes/&lt;citekey&gt;.qmd</code>). Texto extraído de PDF e nota de leitura são salvos lá, nunca aqui; obra nova entra com <code>python tools/library.py add &lt;citekey&gt;</code>, rodado lá. Aqui fica só o ponteiro. PDFs e texto integral nunca vão para repositório público.</li>
 <li>
 <strong>Privacidade</strong>: o catálogo de PDFs, os dados da fila e as estatísticas permanecem nos repositórios privados e no Workstation autenticado. A existência de uma exportação sanitizada não autoriza publicação. Em projetos públicos guarde apenas referências bibliográficas adequadas, nunca IDs, caminhos privados, filas ou textos integrais.</li>
+</ul></li>
+<li>
+<strong>Dados: comece pelo hub</strong> (autor, 2026-12-26). Antes de baixar, procurar ou pedir um dado, consulte o <code>repo-hub</code> (<code>mancano-tales/repo-hub</code>; no disco, a pasta-mãe deste repositório):
+<ul><li>
+<strong>Dado de pesquisa</strong>: <code>tools/data-source/data-catalog.md</code> diz onde está cada conjunto, a origem, a licença e se pode ser compartilhado. Na primeira vez que este projeto usar um conjunto, acrescente a linha dele ao <code>.data-source</code> daqui (crie o arquivo se não existir), pela receita de <code>tools/data-source/README.md</code>. Dado novo entra no Drive e no catálogo na mesma tarefa.</li>
+<li>
+<strong>Dado pessoal do autor</strong>: <code>docs/sensitive-data-protocol.md</code> diz onde mora cada tipo e o que o agente nunca faz.</li>
+<li>Google Drive só pelo <code>rclone</code>, nunca pelas unidades <code>G:</code> a <code>J:</code>. Dados não entram no git.</li>
 </ul></li>
 <li>
 <strong>Sem segredos</strong> em arquivos versionados, issues ou mensagens (tokens, senhas, dados pessoais).</li>

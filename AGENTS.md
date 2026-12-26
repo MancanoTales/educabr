@@ -103,6 +103,19 @@
     publicação. Em projetos públicos guarde apenas referências
     bibliográficas adequadas, nunca IDs, caminhos privados, filas ou
     textos integrais.
+- **Dados: comece pelo hub** (autor, 2026-12-26). Antes de baixar,
+  procurar ou pedir um dado, consulte o `repo-hub`
+  (`mancano-tales/repo-hub`; no disco, a pasta-mãe deste repositório):
+  - **Dado de pesquisa**: `tools/data-source/data-catalog.md` diz onde
+    está cada conjunto, a origem, a licença e se pode ser compartilhado.
+    Na primeira vez que este projeto usar um conjunto, acrescente a
+    linha dele ao `.data-source` daqui (crie o arquivo se não existir),
+    pela receita de `tools/data-source/README.md`. Dado novo entra no
+    Drive e no catálogo na mesma tarefa.
+  - **Dado pessoal do autor**: `docs/sensitive-data-protocol.md` diz
+    onde mora cada tipo e o que o agente nunca faz.
+  - Google Drive só pelo `rclone`, nunca pelas unidades `G:` a `J:`.
+    Dados não entram no git.
 - **Sem segredos** em arquivos versionados, issues ou mensagens (tokens,
   senhas, dados pessoais).
 - **Exportar conversa só quando o autor pedir** (autor, 2026-09-26):
