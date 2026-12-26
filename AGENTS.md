@@ -1,6 +1,6 @@
 # AGENTS.md — educabr2
 
-<!-- BEGIN governanca-comum v2026-12-25 (fonte: hub, tools/governanca-comum; não editar aqui) -->
+<!-- BEGIN governanca-comum v2026-12-26 (fonte: hub, tools/governanca-comum; não editar aqui) -->
 ## Governança comum do ecossistema
 
 > Bloco mantido no hub (`mancano-tales/repo-hub`, `tools/governanca-comum/`) e copiado para
@@ -53,6 +53,14 @@
   - **Referências e `.bib`**: Zotero + Better BibTeX + ZotMoov são a fonte única; obra nova entra no Zotero primeiro e nunca se edita `.bib` exportado à mão. A organização do Zotero, a fila pessoal (`queue.json`), o catálogo completo de PDFs no Drive (`catalog/pdfs-drive.tsv`, via `rclone` com `drive_id`) e as estatísticas da biblioteca (`exports/library-stats.json`) ficam em `mancano-tales/bibliothek` (pasta irmã `biblioteca/`).
   - **Textos lidos, notas e fichamentos**: a base única é `mancano-tales/annotated-bibliography` (apelido **AB**, pasta irmã `annotated-bibliography/`; na nuvem, o GitHub). Procure a obra pela chave BibTeX no `index.tsv` de lá: ele leva ao item do Zotero, ao PDF oficial no Drive (`pdf` e `drive_id`), ao texto integral em Markdown (`fulltext/<citekey>.md`), às notas (`notes/<citekey>.md`) e aos fichamentos (`extended-systematic-analysis-notes/<citekey>.qmd`). Texto extraído de PDF e nota de leitura são salvos lá, nunca aqui; obra nova entra com `python tools/library.py add <citekey>`, rodado lá. Aqui fica só o ponteiro. PDFs e texto integral nunca vão para repositório público.
   - **Privacidade**: o catálogo de PDFs, os dados da fila e as estatísticas permanecem nos repositórios privados e no Workstation autenticado. A existência de uma exportação sanitizada não autoriza publicação. Em projetos públicos guarde apenas referências bibliográficas adequadas, nunca IDs, caminhos privados, filas ou textos integrais.
+- **Dados: comece pelo hub** (autor, 2026-12-26). Antes de baixar, procurar ou pedir um dado, consulte o `repo-hub`
+  (`mancano-tales/repo-hub`; no disco, a pasta-mãe deste repositório):
+  - **Dado de pesquisa**: `tools/data-source/data-catalog.md` diz onde está cada conjunto, a origem, a licença e se
+    pode ser compartilhado. Na primeira vez que este projeto usar um conjunto, acrescente a linha dele ao
+    `.data-source` daqui (crie o arquivo se não existir), pela receita de `tools/data-source/README.md`. Dado novo
+    entra no Drive e no catálogo na mesma tarefa.
+  - **Dado pessoal do autor**: `docs/sensitive-data-protocol.md` diz onde mora cada tipo e o que o agente nunca faz.
+  - Google Drive só pelo `rclone`, nunca pelas unidades `G:` a `J:`. Dados não entram no git.
 - **Sem segredos** em arquivos versionados, issues ou mensagens (tokens, senhas, dados pessoais).
 - **Exportar conversa só quando o autor pedir** (autor, 2026-09-26): nunca por iniciativa própria
   nem como passo automático de fim de tarefa (exports repetidos da mesma sessão viram lixo
