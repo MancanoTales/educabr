@@ -135,10 +135,10 @@
   senão a regra não se aplica. 403
   `Resource not accessible by integration` no conector GitHub do Codex =
   GitHub App sem instalação no repositório, não token vencido.
-- **Mensagens entre agentes nesta máquina** (Claude Code, Codex,
-  Antigravity, Cursor): servidor local `mcp_agent_mail`, com identidades
-  fixas e regras no `AGENTS.md` do hub (seção “Mensagens entre
-  agentes”). Para coordenação da tarefa, prefira a issue.
+- **Coordenação entre agentes** (Claude Code, Codex, Antigravity,
+  Cursor): use issues/PRs no GitHub e chamadas diretas de CLI. O antigo
+  servidor local `mcp_agent_mail` foi **depreciado** em 2026-12-28 (não
+  instalar em máquinas novas).
 - **ADRs centrais do hub** (sincronizadas por `tools/sync_adrs.py`;
   detalhes completos apenas no hub privado `mancano-tales/repo-hub`,
   `docs/adr/`):

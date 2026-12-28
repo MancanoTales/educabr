@@ -42,7 +42,7 @@
 
 <div id="agentsmd--educabr2" class="section level1">
 
-<!-- BEGIN governanca-comum v2026-12-28 (fonte: hub, tools/governanca-comum; não editar aqui) -->
+<!-- BEGIN governanca-comum v2026-12-28.2 (fonte: hub, tools/governanca-comum; não editar aqui) -->
 <div class="section level2">
 <h2 id="governança-comum-do-ecossistema">Governança comum do ecossistema<a class="anchor" aria-label="anchor" href="#governan%C3%A7a-comum-do-ecossistema"></a></h2>
 <blockquote>
@@ -99,7 +99,7 @@
 <li>
 <strong><code>gh</code>/<code>agy</code> “sem autenticação” dentro do Codex quase nunca é credencial</strong> (hub, plano de 2026-09-29): no Windows, o sandbox do Codex roda como outro usuário (<code>CodexSandboxOffline</code>), que não lê o cofre de credenciais do autor e não tem rede. Assinaturas: <code>gh</code> → <code>(default) … token … invalid</code>; <code>agy</code> → <code>You are not logged into Antigravity</code>. <strong>Não rode <code>gh auth login</code></strong>: peça a escalada do comando. Leituras (<code>gh pr|issue view/list</code>, <code>gh repo view</code>, <code>gh run view/list</code>) já saem do sandbox por regra; ponha entre aspas argumento com vírgula (<code>--json "number,state"</code>), senão a regra não se aplica. 403 <code>Resource not accessible by integration</code> no conector GitHub do Codex = GitHub App sem instalação no repositório, não token vencido.</li>
 <li>
-<strong>Mensagens entre agentes nesta máquina</strong> (Claude Code, Codex, Antigravity, Cursor): servidor local <code>mcp_agent_mail</code>, com identidades fixas e regras no <code>AGENTS.md</code> do hub (seção “Mensagens entre agentes”). Para coordenação da tarefa, prefira a issue. <!-- BEGIN adrs -->
+<strong>Coordenação entre agentes</strong> (Claude Code, Codex, Antigravity, Cursor): use issues/PRs no GitHub e chamadas diretas de CLI. O antigo servidor local <code>mcp_agent_mail</code> foi <strong>depreciado</strong> em 2026-12-28 (não instalar em máquinas novas). <!-- BEGIN adrs -->
 </li>
 <li>
 <strong>ADRs centrais do hub</strong> (sincronizadas por <code>tools/sync_adrs.py</code>; detalhes completos apenas no hub privado <code>mancano-tales/repo-hub</code>, <code>docs/adr/</code>):
