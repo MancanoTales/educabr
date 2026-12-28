@@ -1,6 +1,6 @@
 # AGENTS.md — educabr2
 
-<!-- BEGIN governanca-comum v2026-12-26 (fonte: hub, tools/governanca-comum; não editar aqui) -->
+<!-- BEGIN governanca-comum v2026-12-28 (fonte: hub, tools/governanca-comum; não editar aqui) -->
 ## Governança comum do ecossistema
 
 > Bloco mantido no hub (`mancano-tales/repo-hub`, `tools/governanca-comum/`) e copiado para
@@ -77,6 +77,11 @@
 - **Mensagens entre agentes nesta máquina** (Claude Code, Codex, Antigravity, Cursor): servidor local
   `mcp_agent_mail`, com identidades fixas e regras no `AGENTS.md` do hub (seção "Mensagens entre
   agentes"). Para coordenação da tarefa, prefira a issue.
+<!-- BEGIN adrs -->
+- **ADRs centrais do hub** (sincronizadas por `tools/sync_adrs.py`; detalhes completos apenas no hub privado `mancano-tales/repo-hub`, `docs/adr/`):
+  - **ADR 0001** (2026-12-25): `0001-sistema-centralizado-referencias-e-leituras.md` — Sistema centralizado de referências, biblioteca e leituras.
+  - **ADR 0002** (2026-12-28): `0002-infraestrutura-pessoal-hardware-armazenamento.md` — Infraestrutura pessoal: hardware, armazenamento, softwares e dashboard no Workstation.
+<!-- END adrs -->
 <!-- END governanca-comum -->
 
 ## Específico deste repositório
