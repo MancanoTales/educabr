@@ -1,6 +1,6 @@
 # AGENTS.md — educabr2
 
-<!-- BEGIN governanca-comum v2026-12-28 (fonte: hub, tools/governanca-comum; não editar aqui) -->
+<!-- BEGIN governanca-comum v2026-12-28.2 (fonte: hub, tools/governanca-comum; não editar aqui) -->
 ## Governança comum do ecossistema
 
 > Bloco mantido no hub (`mancano-tales/repo-hub`, `tools/governanca-comum/`) e copiado para
@@ -74,9 +74,9 @@
   por regra; ponha entre aspas argumento com vírgula (`--json "number,state"`), senão a regra não se
   aplica. 403 `Resource not accessible by integration` no conector GitHub do Codex = GitHub App sem
   instalação no repositório, não token vencido.
-- **Mensagens entre agentes nesta máquina** (Claude Code, Codex, Antigravity, Cursor): servidor local
-  `mcp_agent_mail`, com identidades fixas e regras no `AGENTS.md` do hub (seção "Mensagens entre
-  agentes"). Para coordenação da tarefa, prefira a issue.
+- **Coordenação entre agentes** (Claude Code, Codex, Antigravity, Cursor): use issues/PRs no GitHub e
+  chamadas diretas de CLI. O antigo servidor local `mcp_agent_mail` foi **depreciado** em 2026-12-28
+  (não instalar em máquinas novas).
 <!-- BEGIN adrs -->
 - **ADRs centrais do hub** (sincronizadas por `tools/sync_adrs.py`; detalhes completos apenas no hub privado `mancano-tales/repo-hub`, `docs/adr/`):
   - **ADR 0001** (2026-12-25): `0001-sistema-centralizado-referencias-e-leituras.md` — Sistema centralizado de referências, biblioteca e leituras.
